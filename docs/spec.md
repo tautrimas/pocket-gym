@@ -54,6 +54,9 @@ The goals are:
 - Context-aware AI that knows current session (if in-session), user historical sessions, and templates.
 - AI used is OpenAI ChatGPT. Add system and user prompts so that AI knows how to respond appropriately (i.e. form diffs for modifications, understand gym context, etc).
 - Quick action buttons for common requests
+- Drop down at the top for going back to previous sessions.
+- Ability to regenerate response if unsatisfied
+- Ability to edit user prompt and resend (clears response past the point of edit).
 
 #### 4.2 Exercise modifications
 - Natural language requests (e.g., "replace barbell row with dumbbell alternative")
@@ -108,6 +111,10 @@ The goals are:
 - Data backup and restore
 - Account management
 - Privacy settings for AI interactions
+
+#### 7.4 AI Settings
+- API key management for AI service
+- Default model selection
 
 ### 8. Technical Features
 
