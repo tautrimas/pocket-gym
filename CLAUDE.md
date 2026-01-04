@@ -1,0 +1,3 @@
+- use Typescript
+- use React for frontend
+- no backend, all local storage
